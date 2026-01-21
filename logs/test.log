@@ -1,0 +1,33 @@
+2026-01-21 16:28:23,193 - INFO - Checking inventory page
+2026-01-21 16:28:23,596 - INFO - Inventory page loaded
+2026-01-21 16:28:32,881 - INFO - Starting login test
+2026-01-21 16:28:33,281 - INFO - Login successful
+2026-01-21 16:28:41,286 - INFO - Starting logout test
+2026-01-21 16:28:41,782 - ERROR - Logout failed: Message: element not interactable
+  (Session info: chrome=143.0.7499.193); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x5c1213
+	0x5c1254
+	0x3ae52b
+	0x3fa5c8
+	0x3ef1c8
+	0x41b4ec
+	0x3eec34
+	0x41b6a4
+	0x43db13
+	0x41b2e6
+	0x3ed321
+	0x3ee1d4
+	0x815254
+	0x81080b
+	0x82d0ea
+	0x5db118
+	0x5e311d
+	0x5c9518
+	0x5c96d9
+	0x5b3a68
+	0x764f5d49
+	0x77a9d5db
+	0x77a9d561
+
